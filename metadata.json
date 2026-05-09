@@ -1,0 +1,14 @@
+{
+  "name": "Beatzy — AI Music Ecosystem",
+  "description": "An advanced AI-powered music creation platform featuring AI generation, remixing, mastering, vocal synthesis, and an intelligent assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Music Generation",
+    "AI Remixing",
+    "AI Mastering",
+    "AI Vocals",
+    "AI Assistant"
+  ]
+}

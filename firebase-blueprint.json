@@ -1,0 +1,25 @@
+{
+  "entities": {
+    "Track": {
+      "title": "Music Track",
+      "description": "An AI generated or processed music track.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "UID of the owner" },
+        "prompt": { "type": "string", "description": "AI prompt used" },
+        "genre": { "type": "string" },
+        "bpm": { "type": "number" },
+        "url": { "type": "string", "description": "URL to the audio blob or storage path" },
+        "createdAt": { "type": "number" },
+        "type": { "type": "string", "enum": ["generation", "remix", "master", "vocal"] }
+      },
+      "required": ["userId", "prompt", "url", "createdAt", "type"]
+    }
+  },
+  "firestore": {
+    "library/{trackId}": {
+      "schema": "Track",
+      "description": "User's personal music library"
+    }
+  }
+}
